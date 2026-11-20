@@ -1,5 +1,8 @@
 [user]
   name = Alexey Mileev
   email = a.mileev@datamonsters.com
+  signingkey = /Users/rozag/.ssh/id_ed25519_dm.pub
 [core]
   sshCommand = ssh -i ~/.ssh/id_ed25519_dm -o IdentitiesOnly=yes
+[gpg]
+  format = ssh
